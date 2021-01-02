@@ -17,3 +17,14 @@ You can only chose one of them and without the <> and the ;.
 If you want to getthe language of the player use
 `LanguageSQL.getLanguage(player);`
 You can get the language from the player.
+
+
+## Coins
+`MySQL.getCoins(player);`
+`MySQL.getCoins(string);`
+`MySQL.setCoins(player);`
+`MySQL.setCoins(string);`
+`MySQL.addCoins(player);`
+`MySQL.addCoins(string);`
+`MySQL.removeCoins(player);`
+`MySQL.removeCoins(string);`
